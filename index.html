@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.webp" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OSPC Projects</title>
+  </head>
+  <body class="overflow-y-scroll overflow-x-hidden bg-black">
+    <div class="sticky top-[-70vh] md:top-[-140dvh] h-0">
+      <canvas class="h-[300dvh] w-dvw -z-40" id="webgl-renderer"></canvas>
+    </div>
+    <main class="sticky top-0 min-w-vw">
+      <section class="relative h-dvh flex flex-col justify-center px-8">
+        <h2
+          class="font-extrabold text-xl md:text-6xl text-center text-gray-950 uppercase mb-4 md:mb-10"
+        >
+          Open Source Programming Club
+        </h2>
+        <h1
+          class="font-extrabold text-5xl md:text-9xl text-center uppercase md:mb-4"
+        >
+          Projects
+        </h1>
+        <p class="font-extrabold text-lg md:text-5xl text-center">
+          2025 - 2026
+        </p>
+        <p class="absolute bottom-8 right-8 text-xs md:text-sm text-black">
+          Made with &lt;3 by nandesh-dev
+        </p>
+      </section>
+      <section class="m-8 md:m-60 mb-80">
+        <h3
+          class="text-white text-3xl md:text-6xl/normal font-extralight md:font-thin uppercase mb-16 md:mb-40"
+        >
+          Individual<br />Projects
+        </h3>
+        <div id="individual-projects__outer"></div>
+        <template id="individual-project-developer">
+          <div class="mb-32">
+            <div class="mb-8 md:mb-20">
+              <h4
+                class="text-white text-2xl md:text-4xl md:mb-4"
+                id="developer-name"
+              ></h4>
+              <p
+                class="text-white text-lg md:text-3xl font-light"
+                id="developer-registration"
+              ></p>
+            </div>
+            <div id="projects"></div>
+          </div>
+        </template>
+        <template id="individual-project-developer__project">
+          <div class="flex flex-row mb-16" id="outer">
+            <div class="hidden md:flex flex-col items-center min-w-36">
+              <p class="text-white text-4xl" id="index">I</p>
+            </div>
+            <div class="w-full">
+              <div
+                class="flex flex-col md:flex-row w-full justify-between mb-6"
+              >
+                <h5
+                  class="text-white text-3xl md:text-4xl font-semibold"
+                  id="name"
+                ></h5>
+                <a
+                  class="w-full md:w-fit text-right text-white md:text-xl underline"
+                  href="https://github.com/gauravag18/Injury-Prediction-In-Athelete"
+                  id="link"
+                ></a>
+              </div>
+              <p
+                class="text-white text-lg md:text-3xl/snug font-extralight"
+                id="description"
+              ></p>
+            </div>
+          </div>
+        </template>
+      </section>
+      <section class="m-8 md:m-48">
+        <h3
+          class="text-white text-3xl md:text-6xl/normal font-extralight md:font-thin uppercase mb-16 md:mb-40"
+        >
+          Group<br />Projects
+        </h3>
+        <div id="group-projects__outer"></div>
+
+        <template id="group-project">
+          <div class="flex flex-row mb-8">
+            <div class="hidden md:flex flex-col items-center min-w-36">
+              <p class="text-white text-4xl" id="index">I</p>
+            </div>
+
+            <div class="mb-16">
+              <div class="flex flex-col md:flex-row justify-between mb-6">
+                <h5
+                  class="text-white text-3xl md:text-4xl font-semibold capitalize"
+                  id="name"
+                ></h5>
+                <a
+                  class="w-full md:w-fit text-right text-white md:text-xl underline"
+                  href="https://github.com/gauravag18/Injury-Prediction-In-Athelete"
+                  id="link"
+                ></a>
+              </div>
+              <p
+                class="text-white text-lg md:text-3xl/snug font-extralight mb-4 md:mb-8"
+                id="description"
+              ></p>
+              <div id="developers"></div>
+            </div>
+          </div>
+        </template>
+        <template id="group-project__developer">
+          <div class="mb-4">
+            <p
+              class="text-white text-xl/relaxed md:text-3xl/relaxed"
+              id="name"
+            ></p>
+            <p
+              class="text-white text-sm md:text-2xl/normal font-extralight"
+              id="role"
+            ></p>
+          </div>
+        </template>
+      </section>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
